@@ -1,2 +1,2 @@
 # FinSight
-P and L application
+This project analyzes monthly P&L data using AI insights.
